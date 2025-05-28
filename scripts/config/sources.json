@@ -1,0 +1,19 @@
+{
+  "Valores y metadatos": [
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo-csv.zip",
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo.xlsx",
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo-sqlite.zip"
+  ],
+  "Metadatos enriquecidos de las series": [
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo-metadatos.csv",
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo-metadatos.xlsx"
+  ],
+  "Valores": [
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo-valores-csv.zip",
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo-valores.xlsx"
+  ],
+  "Fuentes": [
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo-fuentes.csv",
+    "https://apis.datos.gob.ar/series/api/dump/series-tiempo-fuentes.xlsx"
+  ]
+}

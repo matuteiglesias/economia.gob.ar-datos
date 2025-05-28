@@ -1,0 +1,64 @@
+dataset_fuente,series_cant,valores_cant,fecha_primer_valor,fecha_ultimo_valor
+Instituto Nacional de Estadística y Censos (INDEC),9455,824611,1910-01-01,2025-04-01
+"Secretaría de Hacienda, Ministerio de Economía",5058,256044,1961-01-01,2025-04-01
+Banco Central de la República Argentina (BCRA),4287,5701332,1881-01-01,2025-05-06
+Ministerio de Seguridad de la Nación. Dirección Nacional de Estadística Criminal.,4000,67706,2000-01-01,2023-01-01
+Ministerio de Obras Públicas. Secretaría de Gestión Administrativa.Dirección General de Tecnologías de la Información y las Comunicaciones. Dirección Nacional de Transparencia,2810,29974,2009-01-01,2023-04-01
+Ministerio de Producción. Secretaría de la Transformación Productiva. Subsecretaría de Desarrollo y Planeamiento Productivo.,1144,46352,1980-01-01,2019-07-01
+UNCTAD,789,30100,1980-01-01,2023-01-01
+Instituto Nacional de Estadísticas y Censos (INDEC),677,89022,2007-01-01,2025-02-01
+"Ministerio de Economía sobre la base de INDEC, otros Organismos Oficiales y Cámaras  e Instituciones Privadas",351,40481,1980-01-01,2025-04-01
+Instituto Argentino de Mercado de Capitales (IAMC),302,366109,2004-10-04,2024-04-18
+"Secretaría de Política Económica, Ministerio de Economía",283,104513,1980-01-01,2024-10-01
+"Secretaría de Energía, Ministerio de Economía",255,35505,1996-01-01,2025-03-01
+Ministerio de Defensa. Servicio Meteorologico Nacional.,240,105839,2018-11-17,2020-02-02
+Secretaría de Modernización Administrativa,235,9006,2016-07-01,2019-09-01
+"Secretaría de Trabajo, Empleo y Seguridad Social, Ministerio de Capital Humano",206,37677,1965-01-01,2025-08-01
+Fondo Monetario Internacional (FMI),192,40151,1980-01-01,2017-06-01
+Secretaría de Política Económica del Ministerio de Economía en base a Agencia de Recaudación y Control Aduanero (ARCA),171,44716,1996-01-01,2018-08-01
+"Secretaría de Agricultura, Ganadería y Pesca, Ministerio de Economía",148,664271,1979-01-01,2025-04-01
+Secretaría de Asuntos Económicos,115,2996,1935-01-01,1962-01-01
+Subsecretaría de Turismo,101,3601,2012-01-01,2024-04-01
+Compañía Administradora del Mercado Mayorista Eléctrico S.A. (CAMMESA),98,6822,2001-01-01,2025-03-01
+Jefatura de Gabinete de Ministros. Secretaría de Innovación Pública.,84,7644,2020-12-01,2021-03-01
+Asociación de Fábricas de Automotores (ADEFA),60,10777,1951-01-01,2025-04-01
+MAGyP,58,3722,1923-01-01,2024-01-01
+"Secretaría de Política Económica del Ministerio de Economía sobre la base de Sistema Integrado de Información Financiera, Subsecretaría de Seguridad Social, Dirección Nacional de Investigaciones y Análisis Fiscal y ANSES",54,6516,2004-01-01,2025-04-01
+Dirección de Estadística e Información en Salud (DEIS). Secretaría de Gobierno de Salud,50,1450,1990-01-01,2023-01-01
+Ministerio de Salud. Área de Seguimiento y Evaluación,49,840,2003-01-01,2020-01-01
+Mercado Abierto Electronico (MAE),41,6236,2017-01-02,2018-11-20
+Universidad Torcuato Di Tella (UTDT),41,5650,1998-07-01,2025-04-01
+Servicio Nacional de Sanidad y Calidad Agroalimentaria - SENASA,39,443,2008-01-01,2019-01-01
+Instituto de Estadística y Censos - Ciudad Autónoma de Buenos Aires,35,2811,2012-07-01,2025-04-01
+Ministerio de Economía. Secretaría de Hacienda. Subsecretaría de Presupuesto. Dirección General de Sistemas Informáticos de Administración Financiera.,34,680,2004-01-01,2023-01-01
+Administración Nacional de la Seguridad Social (ANSES),34,7445,1971-01-01,2025-05-01
+Bancos Centrales,30,539691,1911-01-01,2025-04-25
+Dirección Nacional de Epidemiología y Análisis de la Situación de Salud. Área de Vigilancia.,25,625,1996-01-01,2020-01-01
+"Instituto Nacional de Estadística y Censos (INDEC) y Secretaría de Política Económica, Ministerio de Economía",22,1065,2004-01-01,2024-10-01
+Administración de Parques Nacionales,21,4347,2008-01-01,2025-03-01
+Cámara Argentina del Acero y Boletín Informativo de Techint,21,6088,1960-01-01,2125-01-01
+Cámara Argentina de Fondos Comunes de Inversión,20,1515,2000-01-01,2024-07-01
+"Banco Central de la República Argentina (BCRA), Mercado Abierto Electrónico (MAE), Rofex",19,105950,2002-03-05,2025-05-09
+INV,17,102,2012-01-01,2017-01-01
+"Ministerio de Trabajo, Empleo y Seguridad Social",15,1395,1996-01-01,2019-01-01
+Instituto Provincial de Estadísticas y Ciencia de Datos - Provincia de Chaco.,11,2624,1960-01-01,2025-04-01
+Dirección Provincial de Estadística y Censos - Provincia de San Luis,10,2350,2005-10-01,2025-04-01
+"Cuenta Satélite de Cultura (DNCN, INDEC y SInCA, Ministerio de Cultura)",10,170,2004-01-01,2020-01-01
+Banco Central de Brasil,10,1525,1988-01-01,2025-01-01
+Dirección de Estadísticas e Investigaciones Económicas (DEIE) - Provincia de Mendoza,10,3579,1968-01-01,2025-03-01
+Instituto Provincial de Estadística y Censos - Provincia de Santa Fe,10,1082,2013-12-01,2025-04-01
+Dirección General de Estadística y Censos - Provincia de Córdoba,10,1420,2013-07-01,2025-04-01
+Ministerio de Salud,6,1512,2020-12-29,2021-09-06
+Compilado de múltiples fuentes primarias (ver metadatos de las series),6,12005,2018-01-08,2024-08-04
+"Banco Central de Brasil, Instituto Brasileiro de Geografia e Estatística (IBGE) y Associação Nacional dos Fabricantes de Veículos Automotores (ANFAVEA)",5,1545,1981-01-01,2025-03-01
+Ministerio de Producción y Trabajo. Observatorio de Empleo y Dinámica Empresarial.,4,228,1996-01-01,2018-10-01
+"IGN,INDEC,BAHRA",3,4071,2018-07-17,2022-04-03
+Direcciones de Bosques Provinciales u otros Organismos Provinciales,3,252,2011-01-01,2017-12-01
+Cámara de la Industria Aceitera de la República Argentina y Centro Exportador de Cereales (CIARA-CEC),3,554,2003-01-01,2025-02-01
+"Dirección de Porcinos, Aves de Granja y No Tradicionales",3,376,2010-01-01,2020-06-01
+Ministerio de Hacienda,3,46,1999-01-01,2022-12-01
+Banco Central de Brasil e Instituto Brasileiro de Geografia e Estatística (IBGE),2,311,2012-03-01,2025-02-01
+Dirección de Estadística - Provincia de Tucumán,2,1300,1968-01-01,2025-03-01
+Dirección Provincial de Estadística y Censos - Provincia de Neuquén,1,282,2001-11-01,2025-04-01
+Dirección Nacional Láctea,1,70,2015-01-01,2020-10-01
+SENASA,1,126,2010-01-01,2020-06-01
