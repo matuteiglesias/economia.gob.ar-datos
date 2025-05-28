@@ -18,6 +18,13 @@ Este repositorio tiene como objetivo proporcionar una manera fácil y convenient
 
 - Lectura de archivos CSV: El repositorio incluye código para leer archivos CSV descargados en pandas DataFrames. Esto permite a los usuarios manipular y analizar los datos de manera sencilla utilizando las funcionalidades de manipulación de datos de pandas.
 
+
+Este repositorio sirve como base para:
+
+- Auditar y mantener un registro actualizado de las series de tiempo publicadas por el Ministerio de Economía.
+- Facilitar el versionado y estandarización de rutas de acceso a los datos.
+- Servir como punto de partida para pipelines de análisis y visualización basados en datos oficiales.
+
 ## Cómo utilizar este repositorio
 
 1. Clona el repositorio en tu máquina local utilizando el siguiente comando:
