@@ -1,1 +1,3 @@
 datos/
+scripts/data/processed/series-tiempo-valores.csv
+scripts/data/interim/series-tiempo-valores.csv
