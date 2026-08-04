@@ -1,42 +1,77 @@
-# Repositorio de Datos Abiertos de Ministerio de Economia AR
+# Datos del Ministerio de Economía — adquisición y exportación
 
-Herramientas para acceso a las series de tiempo ofrecidas por Ministerio de Economia de la Nacion. (Argentina)
+Herramientas para descubrir, descargar, extraer y convertir los dumps de series de tiempo publicados por el Ministerio de Economía de la Nación Argentina.
 
-Este repositorio tiene como objetivo proporcionar una manera fácil y conveniente de acceder a las series de tiempo economicas de Argentina y utilizarlos para análisis y visualizaciones. El repositorio ofrece funciones y scripts para descargar y procesar datos desde diferentes fuentes, y los ofrece en formato CSV para facilitar su uso por parte de la comunidad.
+> **Estado:** pipeline en mantenimiento. En mayo de 2025 se incorporaron scripts secuenciales y un workflow programado; su ejecución completa y la actualidad de `data/` no fueron revalidadas en 2026.
 
-## Características principales
+## Qué resuelve
 
-- Descarga de datos: El repositorio incluye scripts para descargar datos desde diversas fuentes de datos abiertos. Proporcionamos enlaces a diferentes tipos de datos, como valores, metadatos, fuentes y metadatos enriquecidos.
+El repositorio transforma publicaciones externas —ZIP, SQLite, CSV y metadatos— en una estructura local que pueda inspeccionarse y reutilizarse en análisis posteriores.
 
-- Descarga de bases de datos SQLite: El repositorio también ofrece la posibilidad de descargar bases de datos SQLite completas desde enlaces específicos. Esto permite a los usuarios acceder a conjuntos de datos más grandes y realizar análisis más complejos.
+Flujo previsto:
 
-- Extracción de archivos ZIP: Incluimos funciones para extraer el contenido de archivos ZIP descargados. Esto es útil cuando se descargan archivos comprimidos que contienen varios archivos relacionados.
+```text
+fuentes públicas
+  → descubrimiento de enlaces
+  → descarga
+  → extracción de ZIP
+  → lectura de SQLite
+  → exportación a CSV
+```
 
-- Interacción con bases de datos SQLite: El repositorio proporciona código para interactuar con bases de datos SQLite. Los usuarios pueden conectarse a la base de datos, explorar las tablas disponibles y ejecutar consultas personalizadas para extraer los datos que necesiten.
+## Superficie canónica
 
-- Conversión a CSV: Ofrecemos funciones para convertir tablas específicas de la base de datos SQLite en archivos CSV. Esto facilita el uso de los datos en herramientas populares como hojas de cálculo y bibliotecas de análisis de datos.
+- `config/sources.json`: fuentes seleccionadas;
+- `scripts/01_get_links.py`: construye el inventario de enlaces;
+- `scripts/02_download.py`: descarga artefactos;
+- `scripts/03_extract_zip.py`: extrae archivos comprimidos;
+- `scripts/04_extract_sqlite.py`: inspecciona o prepara bases SQLite;
+- `scripts/05_export_csv.py`: exporta tablas a CSV;
+- `notebooks/`: exploración y validación manual;
+- `data/`: artefactos descargados o derivados.
 
-- Lectura de archivos CSV: El repositorio incluye código para leer archivos CSV descargados en pandas DataFrames. Esto permite a los usuarios manipular y analizar los datos de manera sencilla utilizando las funcionalidades de manipulación de datos de pandas.
+## Ejecución manual
 
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 
-Este repositorio sirve como base para:
+python scripts/01_get_links.py
+cp enlaces_datos_actualizados.json config/sources.json
+python scripts/02_download.py
+python scripts/03_extract_zip.py
+python scripts/04_extract_sqlite.py
+python scripts/05_export_csv.py
+```
 
-- Auditar y mantener un registro actualizado de las series de tiempo publicadas por el Ministerio de Economía.
-- Facilitar el versionado y estandarización de rutas de acceso a los datos.
-- Servir como punto de partida para pipelines de análisis y visualización basados en datos oficiales.
+Los nombres y rutas anteriores reflejan la estructura incorporada en 2025. Antes de una ejecución de producción, verificar que cada script y fuente continúe disponible.
 
-## Cómo utilizar este repositorio
+## Automatización
 
-1. Clona el repositorio en tu máquina local utilizando el siguiente comando:
-   
-`git clone https://github.com/matuteiglesias/economia.gob.ar-datos.git`
+`.github/workflows/update-dataset.yml` declara una ejecución semanal y un commit automático de `data/`. La existencia del workflow **no demuestra que siga funcionando**: sus comandos, permisos de escritura, límites de tamaño y endpoints deben probarse en una corrida controlada.
 
-2. Explora los diferentes scripts y funciones disponibles en el repositorio. Puedes encontrar descripciones detalladas y ejemplos de uso en los comentarios dentro del código fuente.
+## Autoridad y límites
 
-3. Personaliza el repositorio según tus necesidades. Además, puedes adaptar las funciones existentes o agregar nuevas funcionalidades según tus requisitos específicos.
+Este repositorio posee la lógica de adquisición y los snapshots versionados que genera. No es un sitio oficial ni redefine los metadatos publicados por el Ministerio.
 
-## Contacto
+Un consumidor debe registrar:
 
-Si tenes preguntas, sugerencias o problemas relacionados con este repositorio, no dudes en ponerte en contacto con nosotros. Podes enviarnos un correo electrónico a matuteiglesias@gmail.com o abrir un issue en este repositorio.
+- URL y fecha de descarga;
+- versión del script;
+- archivo o tabla fuente;
+- transformaciones realizadas después de la exportación.
 
-Esperamos que este repositorio sea útil para tu trabajo con datos economicos de Argentina.
+No asumir que un archivo en `data/` es el dump más reciente solamente porque el workflow esté configurado.
+
+## Próxima revisión útil
+
+1. ejecutar el pipeline contra una fuente pequeña;
+2. corregir cualquier diferencia entre rutas del workflow y rutas reales;
+3. publicar un manifest con fecha, URL, tamaño y checksum;
+4. definir qué outputs merecen versionarse en Git;
+5. declarar una política para archivos grandes.
+
+## Posible cambio de nombre
+
+`economia.gob.ar-datos` puede parecer un repositorio oficial del dominio. `min-economia-arg-datos` o `arg-economic-data-acquisition` comunicarían mejor que se trata de una herramienta independiente.
